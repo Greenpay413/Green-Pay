@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>GreenPay – Recycling wird belohnt</title>
+
+<style>
+
+*{
+box-sizing:border-box;
+}
+
+body{
+margin:0;
+font-family:Arial,Helvetica,sans-serif;
+background:#f3f8f3;
+color:#123;
+}
+
+
+header{
+background:linear-gradient(135deg,#075e2a,#1aa34a);
+color:white;
+padding:60px 20px;
+text-align:center;
+}
+
+header h1{
+font-size:60px;
+margin:0;
+}
+
+header p{
+font-size:24px;
+}
+
+
+.button{
+display:inline-block;
+background:#b7f34a;
+color:#123;
+padding:15px 35px;
+border-radius:40px;
+font-weight:bold;
+text-decoration:none;
+margin-top:20px;
+}
+
+
+
+.hero{
+padding:60px 20px;
+text-align:center;
+}
+
+
+.hero img{
+width:320px;
+max-width:90%;
+border-radius:25px;
+box-shadow:0 10px 25px #999;
+}
+
+
+
+.section{
+padding:50px 20px;
+text-align:center;
+}
+
+
+
+.cards{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+}
+
+
+
+.card{
+background:white;
+width:280px;
+padding:30px;
+border-radius:25px;
+box-shadow:0 5px 20px #ccc;
+}
+
+
+
+.card h2{
+color:#087532;
+}
+
+
+
+footer{
+background:#075e2a;
+color:white;
+padding:30px;
+text-align:center;
+}
+
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>♻️ GreenPay</h1>
+
+<p>Der Abfalleimer, der dich belohnt 🇨🇭</p>
+
+<a class="button">Mehr erfahren</a>
+
+</header>
+
+
+
+<section class="hero">
+
+
+<h2>Abfall rein. Franken raus.</h2>
+
+<p>
+GreenPay macht Recycling einfach:
+Einwerfen, Umwelt schützen und Belohnung erhalten.
+</p>
+
+
+<img src="greenpay-eimer.png">
+
+
+</section>
+
+
+
+
+<section class="section">
+
+<h1>So funktioniert GreenPay</h1>
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<h2>1. Einwerfen</h2>
+
+<p>
+Abfall oben in den smarten Eimer werfen.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>2. Erkennen</h2>
+
+<p>
+Das System prüft den Inhalt automatisch.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>3. Belohnung</h2>
+
+<p>
+Franken werden direkt ausgegeben.
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+<section class="section">
+
+
+<h1>Warum GreenPay?</h1>
+
+
+<div class="cards">
+
+
+<div class="card">
+<h2>🌱 Umwelt</h2>
+<p>Saubere Städte und mehr Recycling.</p>
+</div>
+
+
+<div class="card">
+<h2>💰 Belohnung</h2>
+<p>Recycling wird attraktiv gemacht.</p>
+</div>
+
+
+<div class="card">
+<h2>🇨🇭 Schweiz</h2>
+<p>Entwickelt für Schweizer Orte.</p>
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+<footer>
+
+<h2>GreenPay</h2>
+
+<p>Kontakt: info@greenpay.ch</p>
+
+<p>www.greenpay.ch</p>
+
+<p>© 2026 GreenPay</p>
+
+
+</footer>
+
+
+</body>
+</html>
